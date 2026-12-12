@@ -1,0 +1,10 @@
+build*/
+out/
+*.dll
+*.exe
+*.log
+*.jsonl
+ai_config.ini
+.env*
+__pycache__/
+.vs/
